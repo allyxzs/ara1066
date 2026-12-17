@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" role="img" aria-label="Demo route timeline">
+<rect width="880" height="460" fill="#04120b"/>
+<text x="40" y="48" font-family="monospace" font-size="24" font-weight="700" fill="#eafff3">ARA 1066 — Demo route timeline (estimated minutes)</text>
+<text x="40" y="80" font-family="monospace" font-size="16" fill="#8fe8bb">Central → Aeroporto · 38 min · fare 8.50 · 1 transfer(s)</text>
+<rect x="40.0" y="150" width="63.2" height="64" rx="10" fill="#14532d" opacity="1"/>
+<text x="50.0" y="190" font-family="monospace" font-size="15" font-weight="700" fill="#04120b">wait 3</text>
+<rect x="103.2" y="150" width="315.8" height="64" rx="10" fill="#52e39a" opacity="1"/>
+<text x="113.2" y="190" font-family="monospace" font-size="15" font-weight="700" fill="#04120b">Verde 15 min</text>
+<rect x="418.9" y="150" width="84.2" height="64" rx="10" fill="#14532d" opacity="1"/>
+<text x="428.9" y="190" font-family="monospace" font-size="15" font-weight="700" fill="#04120b">wait 4</text>
+<rect x="503.2" y="150" width="231.6" height="64" rx="10" fill="#2dd4bf" opacity="1"/>
+<text x="513.2" y="190" font-family="monospace" font-size="15" font-weight="700" fill="#04120b">Azul 11 min</text>
+<rect x="734.7" y="150" width="105.3" height="64" rx="10" fill="#facc15"/>
+<circle cx="52" cy="264" r="8" fill="#52e39a" stroke="#ffffff" stroke-width="2"/>
+<text x="74" y="270" font-family="monospace" font-size="17" fill="#d9ffe9">Verde: Central → Parque · wait 3 min · ride 15 min · fare 4.50</text>
+<circle cx="52" cy="308" r="8" fill="#52e39a" stroke="#ffffff" stroke-width="2"/>
+<text x="74" y="314" font-family="monospace" font-size="17" fill="#d9ffe9">Azul: Parque → Aeroporto · wait 4 min · ride 11 min · fare 4.00</text>
+<text x="40" y="430" font-family="monospace" font-size="13" fill="#6fae8c">Estimates from the provided data (wait = headway/2, transfer penalty 5 min). Not official operator information.</text>
+</svg>
